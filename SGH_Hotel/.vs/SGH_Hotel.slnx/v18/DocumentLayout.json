@@ -1,0 +1,1271 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\sgh_hotel\\forms\\frmcheckout.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|solutionrelative:sgh_hotel\\forms\\frmcheckout.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|c:\\users\\ndeka\\source\\repos\\sgh_hotel\\sgh_hotel\\exceptions\\reservanaoencontradaexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|solutionrelative:sgh_hotel\\exceptions\\reservanaoencontradaexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|c:\\users\\ndeka\\source\\repos\\sgh_hotel\\sgh_hotel\\exceptions\\quartoindisponivelexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|solutionrelative:sgh_hotel\\exceptions\\quartoindisponivelexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|c:\\users\\ndeka\\source\\repos\\sgh_hotel\\sgh_hotel\\exceptions\\datainvalidaexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|solutionrelative:sgh_hotel\\exceptions\\datainvalidaexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|c:\\users\\ndeka\\source\\repos\\sgh_hotel\\sgh_hotel\\exceptions\\checkinsemreservaexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|solutionrelative:sgh_hotel\\exceptions\\checkinsemreservaexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|c:\\users\\ndeka\\source\\repos\\sgh_hotel\\sgh_hotel\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|solutionrelative:sgh_hotel\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|c:\\users\\ndeka\\source\\repos\\sgh_hotel\\sgh_hotel\\utils\\mensagens.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|solutionrelative:sgh_hotel\\utils\\mensagens.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|c:\\users\\ndeka\\source\\repos\\sgh_hotel\\sgh_hotel\\forms\\frmmonitorreservas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|solutionrelative:sgh_hotel\\forms\\frmmonitorreservas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|c:\\users\\ndeka\\source\\repos\\sgh_hotel\\sgh_hotel\\database\\db_sghotel.sql||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|solutionrelative:sgh_hotel\\database\\db_sghotel.sql||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\sgh_hotel\\forms\\frmprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|solutionrelative:sgh_hotel\\forms\\frmprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\sgh_hotel\\forms\\frmmonitorreservas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|solutionrelative:sgh_hotel\\forms\\frmmonitorreservas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|c:\\users\\ndeka\\source\\repos\\sgh_hotel\\sgh_hotel\\forms\\frmprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|solutionrelative:sgh_hotel\\forms\\frmprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|c:\\users\\ndeka\\source\\repos\\sgh_hotel\\sgh_hotel\\repositories\\reservarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|solutionrelative:sgh_hotel\\repositories\\reservarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|c:\\users\\ndeka\\source\\repos\\sgh_hotel\\sgh_hotel\\enums\\tipoquarto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|solutionrelative:sgh_hotel\\enums\\tipoquarto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|c:\\users\\ndeka\\source\\repos\\sgh_hotel\\sgh_hotel\\enums\\estadoreserva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|solutionrelative:sgh_hotel\\enums\\estadoreserva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|c:\\users\\ndeka\\source\\repos\\sgh_hotel\\sgh_hotel\\repositories\\quartorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|solutionrelative:sgh_hotel\\repositories\\quartorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|c:\\users\\ndeka\\source\\repos\\sgh_hotel\\sgh_hotel\\forms\\frmcheckout.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|solutionrelative:sgh_hotel\\forms\\frmcheckout.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|c:\\users\\ndeka\\source\\repos\\sgh_hotel\\sgh_hotel\\forms\\frmdisponibilidadequartos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|solutionrelative:sgh_hotel\\forms\\frmdisponibilidadequartos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\sgh_hotel\\forms\\frmdisponibilidadequartos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|solutionrelative:sgh_hotel\\forms\\frmdisponibilidadequartos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\sgh_hotel\\forms\\frmutilizadores.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|solutionrelative:sgh_hotel\\forms\\frmutilizadores.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\sgh_hotel\\forms\\frmservicos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|solutionrelative:sgh_hotel\\forms\\frmservicos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\sgh_hotel\\forms\\frmreservas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|solutionrelative:sgh_hotel\\forms\\frmreservas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\sgh_hotel\\forms\\frmquartos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|solutionrelative:sgh_hotel\\forms\\frmquartos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\sgh_hotel\\forms\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|solutionrelative:sgh_hotel\\forms\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\sgh_hotel\\forms\\frmhistoricoclientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|solutionrelative:sgh_hotel\\forms\\frmhistoricoclientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\sgh_hotel\\forms\\frmdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|solutionrelative:sgh_hotel\\forms\\frmdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\sgh_hotel\\forms\\frmclientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|solutionrelative:sgh_hotel\\forms\\frmclientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\sgh_hotel\\forms\\frmcheckin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|solutionrelative:sgh_hotel\\forms\\frmcheckin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|c:\\users\\ndeka\\source\\repos\\sgh_hotel\\sgh_hotel\\forms\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|solutionrelative:sgh_hotel\\forms\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\sgh_hotel\\forms\\frmrelatorioocupacao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|solutionrelative:sgh_hotel\\forms\\frmrelatorioocupacao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A98427-FC9A-4B73-ADFF-5D4227BE1668}|SGH_Hotel\\SGH_Hotel.csproj|C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\sgh_hotel\\forms\\frmclientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F7A98427-FC9A-4B73-ADFF-5D4227BE1668}|SGH_Hotel\\SGH_Hotel.csproj|solutionrelative:sgh_hotel\\forms\\frmclientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|c:\\users\\ndeka\\source\\repos\\sgh_hotel\\sgh_hotel\\models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|solutionrelative:sgh_hotel\\models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|c:\\users\\ndeka\\source\\repos\\sgh_hotel\\sgh_hotel\\models\\factura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|solutionrelative:sgh_hotel\\models\\factura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|c:\\users\\ndeka\\source\\repos\\sgh_hotel\\sgh_hotel\\forms\\frmrelatorioocupacao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|solutionrelative:sgh_hotel\\forms\\frmrelatorioocupacao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|c:\\users\\ndeka\\source\\repos\\sgh_hotel\\sgh_hotel\\forms\\frmdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|solutionrelative:sgh_hotel\\forms\\frmdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|c:\\users\\ndeka\\source\\repos\\sgh_hotel\\sgh_hotel\\forms\\frmquartos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|solutionrelative:sgh_hotel\\forms\\frmquartos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|c:\\users\\ndeka\\source\\repos\\sgh_hotel\\sgh_hotel\\forms\\frmreservas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|solutionrelative:sgh_hotel\\forms\\frmreservas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|c:\\users\\ndeka\\source\\repos\\sgh_hotel\\sgh_hotel\\forms\\frmcheckin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|solutionrelative:sgh_hotel\\forms\\frmcheckin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|c:\\users\\ndeka\\source\\repos\\sgh_hotel\\sgh_hotel\\models\\utilizador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|solutionrelative:sgh_hotel\\models\\utilizador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|c:\\users\\ndeka\\source\\repos\\sgh_hotel\\sgh_hotel\\models\\reserva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|solutionrelative:sgh_hotel\\models\\reserva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|c:\\users\\ndeka\\source\\repos\\sgh_hotel\\sgh_hotel\\models\\quarto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|solutionrelative:sgh_hotel\\models\\quarto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|c:\\users\\ndeka\\source\\repos\\sgh_hotel\\sgh_hotel\\models\\itemservico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|solutionrelative:sgh_hotel\\models\\itemservico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|c:\\users\\ndeka\\source\\repos\\sgh_hotel\\sgh_hotel\\models\\estadia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|solutionrelative:sgh_hotel\\models\\estadia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|c:\\users\\ndeka\\source\\repos\\sgh_hotel\\sgh_hotel\\forms\\frmclientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|solutionrelative:sgh_hotel\\forms\\frmclientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|c:\\users\\ndeka\\source\\repos\\sgh_hotel\\sgh_hotel\\services\\pdfservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|solutionrelative:sgh_hotel\\services\\pdfservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|c:\\users\\ndeka\\source\\repos\\sgh_hotel\\sgh_hotel\\repositories\\clienterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|solutionrelative:sgh_hotel\\repositories\\clienterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|c:\\users\\ndeka\\source\\repos\\sgh_hotel\\sgh_hotel\\interfaces\\ifacturavel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|solutionrelative:sgh_hotel\\interfaces\\ifacturavel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|c:\\users\\ndeka\\source\\repos\\sgh_hotel\\sgh_hotel\\services\\gestorhotel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|solutionrelative:sgh_hotel\\services\\gestorhotel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|c:\\users\\ndeka\\source\\repos\\sgh_hotel\\sgh_hotel\\services\\quartoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|solutionrelative:sgh_hotel\\services\\quartoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|c:\\users\\ndeka\\source\\repos\\sgh_hotel\\sgh_hotel\\services\\reservaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|solutionrelative:sgh_hotel\\services\\reservaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|c:\\users\\ndeka\\source\\repos\\sgh_hotel\\sgh_hotel\\services\\\u2500 reservaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|solutionrelative:sgh_hotel\\services\\\u2500 reservaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|c:\\users\\ndeka\\source\\repos\\sgh_hotel\\sgh_hotel\\forms\\frmcheckout.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|solutionrelative:sgh_hotel\\forms\\frmcheckout.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|c:\\users\\ndeka\\source\\repos\\sgh_hotel\\sgh_hotel\\repositories\\utilizadorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|solutionrelative:sgh_hotel\\repositories\\utilizadorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|c:\\users\\ndeka\\source\\repos\\sgh_hotel\\sgh_hotel\\repositories\\dashboardrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|solutionrelative:sgh_hotel\\repositories\\dashboardrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|c:\\users\\ndeka\\source\\repos\\sgh_hotel\\sgh_hotel\\repositories\\estadiarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|solutionrelative:sgh_hotel\\repositories\\estadiarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|c:\\users\\ndeka\\source\\repos\\sgh_hotel\\sgh_hotel\\repositories\\conexaobd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|solutionrelative:sgh_hotel\\repositories\\conexaobd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|c:\\users\\ndeka\\source\\repos\\sgh_hotel\\sgh_hotel\\forms\\frmservicos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|solutionrelative:sgh_hotel\\forms\\frmservicos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|c:\\users\\ndeka\\source\\repos\\sgh_hotel\\sgh_hotel\\utils\\sessao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|solutionrelative:sgh_hotel\\utils\\sessao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|c:\\users\\ndeka\\source\\repos\\sgh_hotel\\sgh_hotel\\utils\\formatador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|solutionrelative:sgh_hotel\\utils\\formatador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|c:\\users\\ndeka\\source\\repos\\sgh_hotel\\sgh_hotel\\utils\\constantes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|solutionrelative:sgh_hotel\\utils\\constantes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|c:\\users\\ndeka\\source\\repos\\sgh_hotel\\sgh_hotel\\forms\\frmprincipal.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|solutionrelative:sgh_hotel\\forms\\frmprincipal.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|c:\\users\\ndeka\\source\\repos\\sgh_hotel\\sgh_hotel\\forms\\frmutilizadores.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|solutionrelative:sgh_hotel\\forms\\frmutilizadores.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A98427-FC9A-4B73-ADFF-5D4227BE1668}|SGH_Hotel\\SGH_Hotel.csproj|C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\sgh_hotel\\forms\\frmreservas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F7A98427-FC9A-4B73-ADFF-5D4227BE1668}|SGH_Hotel\\SGH_Hotel.csproj|solutionrelative:sgh_hotel\\forms\\frmreservas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|c:\\users\\ndeka\\source\\repos\\sgh_hotel\\sgh_hotel\\repositories\\facturarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|solutionrelative:sgh_hotel\\repositories\\facturarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A98427-FC9A-4B73-ADFF-5D4227BE1668}|SGH_Hotel\\SGH_Hotel.csproj|C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\sgh_hotel\\forms\\frmrelatorioocupacao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F7A98427-FC9A-4B73-ADFF-5D4227BE1668}|SGH_Hotel\\SGH_Hotel.csproj|solutionrelative:sgh_hotel\\forms\\frmrelatorioocupacao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A98427-FC9A-4B73-ADFF-5D4227BE1668}|SGH_Hotel\\SGH_Hotel.csproj|C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\sgh_hotel\\forms\\frmservicos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F7A98427-FC9A-4B73-ADFF-5D4227BE1668}|SGH_Hotel\\SGH_Hotel.csproj|solutionrelative:sgh_hotel\\forms\\frmservicos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A98427-FC9A-4B73-ADFF-5D4227BE1668}|SGH_Hotel\\SGH_Hotel.csproj|C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\sgh_hotel\\forms\\frmquartos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F7A98427-FC9A-4B73-ADFF-5D4227BE1668}|SGH_Hotel\\SGH_Hotel.csproj|solutionrelative:sgh_hotel\\forms\\frmquartos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|c:\\users\\ndeka\\source\\repos\\sgh_hotel\\sgh_hotel\\forms\\frmhistoricoclientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|solutionrelative:sgh_hotel\\forms\\frmhistoricoclientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A98427-FC9A-4B73-ADFF-5D4227BE1668}|SGH_Hotel\\SGH_Hotel.csproj|C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\sgh_hotel\\forms\\frmhistoricoclientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F7A98427-FC9A-4B73-ADFF-5D4227BE1668}|SGH_Hotel\\SGH_Hotel.csproj|solutionrelative:sgh_hotel\\forms\\frmhistoricoclientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A98427-FC9A-4B73-ADFF-5D4227BE1668}|SGH_Hotel\\SGH_Hotel.csproj|C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\sgh_hotel\\forms\\frmcheckout.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F7A98427-FC9A-4B73-ADFF-5D4227BE1668}|SGH_Hotel\\SGH_Hotel.csproj|solutionrelative:sgh_hotel\\forms\\frmcheckout.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A98427-FC9A-4B73-ADFF-5D4227BE1668}|SGH_Hotel\\SGH_Hotel.csproj|C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\sgh_hotel\\forms\\frmcheckin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F7A98427-FC9A-4B73-ADFF-5D4227BE1668}|SGH_Hotel\\SGH_Hotel.csproj|solutionrelative:sgh_hotel\\forms\\frmcheckin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|c:\\users\\ndeka\\source\\repos\\sgh_hotel\\sgh_hotel\\repositories\\itemservicorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|solutionrelative:sgh_hotel\\repositories\\itemservicorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|c:\\users\\ndeka\\source\\repos\\sgh_hotel\\sgh_hotel\\services\\clienteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|solutionrelative:sgh_hotel\\services\\clienteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|c:\\users\\ndeka\\source\\repos\\sgh_hotel\\sgh_hotel\\services\\estadiaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|solutionrelative:sgh_hotel\\services\\estadiaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|c:\\users\\ndeka\\source\\repos\\sgh_hotel\\sgh_hotel\\services\\facturaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A09BE1AE-7505-C0B6-C823-32FDDD048E35}|SGH_Hotel\\SGH_Hotel.csproj|solutionrelative:sgh_hotel\\services\\facturaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\sgh_hotel\\forms\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:sgh_hotel\\forms\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\Form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SGH_Hotel\\Forms\\Form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\Form1.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SGH_Hotel\\Forms\\Form1.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "QuartoIndisponivelException.cs",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Exceptions\\QuartoIndisponivelException.cs",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Exceptions\\QuartoIndisponivelException.cs",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Exceptions\\QuartoIndisponivelException.cs",
+              "RelativeToolTip": "SGH_Hotel\\Exceptions\\QuartoIndisponivelException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T11:45:09.764Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ReservaNaoEncontradaException.cs",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Exceptions\\ReservaNaoEncontradaException.cs",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Exceptions\\ReservaNaoEncontradaException.cs",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Exceptions\\ReservaNaoEncontradaException.cs",
+              "RelativeToolTip": "SGH_Hotel\\Exceptions\\ReservaNaoEncontradaException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T11:48:21.232Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FrmCheckOut.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\FrmCheckOut.cs",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Forms\\FrmCheckOut.cs",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\FrmCheckOut.cs [Projeto]",
+              "RelativeToolTip": "SGH_Hotel\\Forms\\FrmCheckOut.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T12:07:24.183Z",
+              "EditorCaption": " [Projeto]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CheckInSemReservaException.cs",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Exceptions\\CheckInSemReservaException.cs",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Exceptions\\CheckInSemReservaException.cs",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Exceptions\\CheckInSemReservaException.cs",
+              "RelativeToolTip": "SGH_Hotel\\Exceptions\\CheckInSemReservaException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T11:49:10.874Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DataInvalidaException.cs",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Exceptions\\DataInvalidaException.cs",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Exceptions\\DataInvalidaException.cs",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Exceptions\\DataInvalidaException.cs",
+              "RelativeToolTip": "SGH_Hotel\\Exceptions\\DataInvalidaException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T11:47:29.581Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Program.cs",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Program.cs",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Program.cs",
+              "RelativeToolTip": "SGH_Hotel\\Program.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAqwA8AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T13:45:31.615Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Mensagens.cs",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Utils\\Mensagens.cs",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Utils\\Mensagens.cs",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Utils\\Mensagens.cs",
+              "RelativeToolTip": "SGH_Hotel\\Utils\\Mensagens.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAAAC4AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T23:24:49.363Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DB_SGHotel.sql",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Database\\DB_SGHotel.sql",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Database\\DB_SGHotel.sql",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Database\\DB_SGHotel.sql",
+              "RelativeToolTip": "SGH_Hotel\\Database\\DB_SGHotel.sql",
+              "ViewState": "AgIAALoAAAAAAAAAAAAAANAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-06-18T22:35:48.814Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FrmMonitorReservas.cs",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\FrmMonitorReservas.cs",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Forms\\FrmMonitorReservas.cs",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\FrmMonitorReservas.cs",
+              "RelativeToolTip": "SGH_Hotel\\Forms\\FrmMonitorReservas.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T08:26:52.755Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FrmPrincipal.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\FrmPrincipal.cs",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Forms\\FrmPrincipal.cs",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\FrmPrincipal.cs [Projeto]",
+              "RelativeToolTip": "SGH_Hotel\\Forms\\FrmPrincipal.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T23:06:24.037Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FrmMonitorReservas.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\FrmMonitorReservas.cs",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Forms\\FrmMonitorReservas.cs",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\FrmMonitorReservas.cs [Projeto]",
+              "RelativeToolTip": "SGH_Hotel\\Forms\\FrmMonitorReservas.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T08:18:38.592Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FrmPrincipal.cs",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\FrmPrincipal.cs",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Forms\\FrmPrincipal.cs",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\FrmPrincipal.cs",
+              "RelativeToolTip": "SGH_Hotel\\Forms\\FrmPrincipal.cs",
+              "ViewState": "AgIAALUAAAAAAAAAAADgv8UAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T08:32:47.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "QuartoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Repositories\\QuartoRepository.cs",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Repositories\\QuartoRepository.cs",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Repositories\\QuartoRepository.cs",
+              "RelativeToolTip": "SGH_Hotel\\Repositories\\QuartoRepository.cs",
+              "ViewState": "AgIAAKsAAAAAAAAAAIBJwLAAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T12:13:35.324Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "FrmCheckOut.cs",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\FrmCheckOut.cs",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Forms\\FrmCheckOut.cs",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\FrmCheckOut.cs",
+              "RelativeToolTip": "SGH_Hotel\\Forms\\FrmCheckOut.cs",
+              "ViewState": "AgIAAFgAAAAAAAAAAIBJwFwAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T12:39:48.639Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ReservaRepository.cs",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Repositories\\ReservaRepository.cs",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Repositories\\ReservaRepository.cs",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Repositories\\ReservaRepository.cs",
+              "RelativeToolTip": "SGH_Hotel\\Repositories\\ReservaRepository.cs",
+              "ViewState": "AgIAABIBAAAAAAAAAIBJwCYBAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T12:16:36.674Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "FrmDisponibilidadeQuartos.cs",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\FrmDisponibilidadeQuartos.cs",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Forms\\FrmDisponibilidadeQuartos.cs",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\FrmDisponibilidadeQuartos.cs",
+              "RelativeToolTip": "SGH_Hotel\\Forms\\FrmDisponibilidadeQuartos.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAIBJwEIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T21:58:11.408Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "EstadoReserva.cs",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Enums\\EstadoReserva.cs",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Enums\\EstadoReserva.cs",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Enums\\EstadoReserva.cs",
+              "RelativeToolTip": "SGH_Hotel\\Enums\\EstadoReserva.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T11:22:16.072Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "TipoQuarto.cs",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Enums\\TipoQuarto.cs",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Enums\\TipoQuarto.cs",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Enums\\TipoQuarto.cs",
+              "RelativeToolTip": "SGH_Hotel\\Enums\\TipoQuarto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T11:20:43.434Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "FrmDisponibilidadeQuartos.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\FrmDisponibilidadeQuartos.cs",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Forms\\FrmDisponibilidadeQuartos.cs",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\FrmDisponibilidadeQuartos.cs [Projeto]",
+              "RelativeToolTip": "SGH_Hotel\\Forms\\FrmDisponibilidadeQuartos.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T21:55:09.702Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "FrmUtilizadores.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\FrmUtilizadores.cs",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Forms\\FrmUtilizadores.cs",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\FrmUtilizadores.cs [Projeto]",
+              "RelativeToolTip": "SGH_Hotel\\Forms\\FrmUtilizadores.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T19:10:29.541Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "FrmServicos.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\FrmServicos.cs",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Forms\\FrmServicos.cs",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\FrmServicos.cs [Design]",
+              "RelativeToolTip": "SGH_Hotel\\Forms\\FrmServicos.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T12:09:31.535Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "FrmReservas.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\FrmReservas.cs",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Forms\\FrmReservas.cs",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\FrmReservas.cs [Design]",
+              "RelativeToolTip": "SGH_Hotel\\Forms\\FrmReservas.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T18:39:14.041Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "FrmQuartos.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\FrmQuartos.cs",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Forms\\FrmQuartos.cs",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\FrmQuartos.cs [Design]",
+              "RelativeToolTip": "SGH_Hotel\\Forms\\FrmQuartos.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T12:08:56.218Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "FrmLogin.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\FrmLogin.cs",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Forms\\FrmLogin.cs",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\FrmLogin.cs [Projeto]",
+              "RelativeToolTip": "SGH_Hotel\\Forms\\FrmLogin.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T14:24:55.414Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "FrmHistoricoClientes.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\FrmHistoricoClientes.cs",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Forms\\FrmHistoricoClientes.cs",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\FrmHistoricoClientes.cs [Design]",
+              "RelativeToolTip": "SGH_Hotel\\Forms\\FrmHistoricoClientes.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T12:08:22.69Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "FrmDashboard.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\FrmDashboard.cs",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Forms\\FrmDashboard.cs",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\FrmDashboard.cs [Projeto]",
+              "RelativeToolTip": "SGH_Hotel\\Forms\\FrmDashboard.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T14:04:18.621Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "FrmClientes.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\FrmClientes.cs",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Forms\\FrmClientes.cs",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\FrmClientes.cs [Design]",
+              "RelativeToolTip": "SGH_Hotel\\Forms\\FrmClientes.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T12:07:56.56Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "FrmCheckIn.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\FrmCheckIn.cs",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Forms\\FrmCheckIn.cs",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\FrmCheckIn.cs [Design]",
+              "RelativeToolTip": "SGH_Hotel\\Forms\\FrmCheckIn.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T12:07:02.566Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "FrmLogin.cs",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\FrmLogin.cs",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Forms\\FrmLogin.cs",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\FrmLogin.cs",
+              "RelativeToolTip": "SGH_Hotel\\Forms\\FrmLogin.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAADgv1UAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T00:09:35.476Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "FrmRelatorioOcupacao.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\FrmRelatorioOcupacao.cs",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Forms\\FrmRelatorioOcupacao.cs",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\FrmRelatorioOcupacao.cs [Design]",
+              "RelativeToolTip": "SGH_Hotel\\Forms\\FrmRelatorioOcupacao.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T12:09:13.351Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Factura.cs",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Models\\Factura.cs",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Models\\Factura.cs",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Models\\Factura.cs",
+              "RelativeToolTip": "SGH_Hotel\\Models\\Factura.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAABBwAgAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T11:39:00.397Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Models\\Cliente.cs",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Models\\Cliente.cs",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Models\\Cliente.cs",
+              "RelativeToolTip": "SGH_Hotel\\Models\\Cliente.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAABQwBAAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T11:23:23.644Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "FrmRelatorioOcupacao.cs",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\FrmRelatorioOcupacao.cs",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Forms\\FrmRelatorioOcupacao.cs",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\FrmRelatorioOcupacao.cs",
+              "RelativeToolTip": "SGH_Hotel\\Forms\\FrmRelatorioOcupacao.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAIBJwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T09:16:17.772Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "FrmDashboard.cs",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\FrmDashboard.cs",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Forms\\FrmDashboard.cs",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\FrmDashboard.cs",
+              "RelativeToolTip": "SGH_Hotel\\Forms\\FrmDashboard.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAABQwDAAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T14:17:28.592Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "FrmQuartos.cs",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\FrmQuartos.cs",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Forms\\FrmQuartos.cs",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\FrmQuartos.cs",
+              "RelativeToolTip": "SGH_Hotel\\Forms\\FrmQuartos.cs",
+              "ViewState": "AgIAAHEAAAAAAAAAAIBJwE0AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T22:40:37.97Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "FrmReservas.cs",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\FrmReservas.cs",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Forms\\FrmReservas.cs",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\FrmReservas.cs",
+              "RelativeToolTip": "SGH_Hotel\\Forms\\FrmReservas.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAIBJwCAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T15:37:15.278Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "FrmCheckIn.cs",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\FrmCheckIn.cs",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Forms\\FrmCheckIn.cs",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\FrmCheckIn.cs",
+              "RelativeToolTip": "SGH_Hotel\\Forms\\FrmCheckIn.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAIBJwDMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T23:47:46.513Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Utilizador.cs",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Models\\Utilizador.cs",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Models\\Utilizador.cs",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Models\\Utilizador.cs",
+              "RelativeToolTip": "SGH_Hotel\\Models\\Utilizador.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAxwAgAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T14:21:31.346Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Reserva.cs",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Models\\Reserva.cs",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Models\\Reserva.cs",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Models\\Reserva.cs",
+              "RelativeToolTip": "SGH_Hotel\\Models\\Reserva.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAA2wAkAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T11:25:37.179Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Quarto.cs",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Models\\Quarto.cs",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Models\\Quarto.cs",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Models\\Quarto.cs",
+              "RelativeToolTip": "SGH_Hotel\\Models\\Quarto.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAUwBEAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T11:24:30.235Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "ItemServico.cs",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Models\\ItemServico.cs",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Models\\ItemServico.cs",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Models\\ItemServico.cs",
+              "RelativeToolTip": "SGH_Hotel\\Models\\ItemServico.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwAwAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T11:35:09.298Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Estadia.cs",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Models\\Estadia.cs",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Models\\Estadia.cs",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Models\\Estadia.cs",
+              "RelativeToolTip": "SGH_Hotel\\Models\\Estadia.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAA2wAkAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T11:36:31.753Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "FrmClientes.cs",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\FrmClientes.cs",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Forms\\FrmClientes.cs",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\FrmClientes.cs",
+              "RelativeToolTip": "SGH_Hotel\\Forms\\FrmClientes.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAIBZwEIAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T08:45:46.794Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "PdfService.cs",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Services\\PdfService.cs",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Services\\PdfService.cs",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Services\\PdfService.cs",
+              "RelativeToolTip": "SGH_Hotel\\Services\\PdfService.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAiwEwAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T10:14:56.301Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "ClienteRepository.cs",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Repositories\\ClienteRepository.cs",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Repositories\\ClienteRepository.cs",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Repositories\\ClienteRepository.cs",
+              "RelativeToolTip": "SGH_Hotel\\Repositories\\ClienteRepository.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAiwBgAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T12:12:25.066Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "IFacturavel.cs",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Interfaces\\IFacturavel.cs",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Interfaces\\IFacturavel.cs",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Interfaces\\IFacturavel.cs",
+              "RelativeToolTip": "SGH_Hotel\\Interfaces\\IFacturavel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T11:38:08.223Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "GestorHotel.cs",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Services\\GestorHotel.cs",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Services\\GestorHotel.cs",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Services\\GestorHotel.cs",
+              "RelativeToolTip": "SGH_Hotel\\Services\\GestorHotel.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAIBZwDQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T11:54:55.23Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "QuartoService.cs",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Services\\QuartoService.cs",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Services\\QuartoService.cs",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Services\\QuartoService.cs",
+              "RelativeToolTip": "SGH_Hotel\\Services\\QuartoService.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAiwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T12:47:48.714Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "ReservaService.cs",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Services\\ReservaService.cs",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Services\\ReservaService.cs",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Services\\ReservaService.cs",
+              "RelativeToolTip": "SGH_Hotel\\Services\\ReservaService.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAqwAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T12:49:23.198Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "\u2500 ReservaService.cs",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Services\\\u2500 ReservaService.cs",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Services\\\u2500 ReservaService.cs",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Services\\\u2500 ReservaService.cs",
+              "RelativeToolTip": "SGH_Hotel\\Services\\\u2500 ReservaService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T10:14:26.659Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "FrmCheckOut.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\FrmCheckOut.Designer.cs",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Forms\\FrmCheckOut.Designer.cs",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\FrmCheckOut.Designer.cs",
+              "RelativeToolTip": "SGH_Hotel\\Forms\\FrmCheckOut.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAIAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T12:14:36.05Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "UtilizadorRepository.cs",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Repositories\\UtilizadorRepository.cs",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Repositories\\UtilizadorRepository.cs",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Repositories\\UtilizadorRepository.cs",
+              "RelativeToolTip": "SGH_Hotel\\Repositories\\UtilizadorRepository.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAswG0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T14:22:46.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "Microsoft.Common.CurrentVersion.targets",
+              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\18\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\18\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ViewState": "AgIAAAYVAAAAAAAAAAAwwBUVAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2026-06-17T22:55:35.59Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "DashboardRepository.cs",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Repositories\\DashboardRepository.cs",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Repositories\\DashboardRepository.cs",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Repositories\\DashboardRepository.cs",
+              "RelativeToolTip": "SGH_Hotel\\Repositories\\DashboardRepository.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAswFkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T19:59:34.832Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "EstadiaRepository.cs",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Repositories\\EstadiaRepository.cs",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Repositories\\EstadiaRepository.cs",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Repositories\\EstadiaRepository.cs",
+              "RelativeToolTip": "SGH_Hotel\\Repositories\\EstadiaRepository.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAIBZwIwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T23:40:15.483Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "ConexaoBD.cs",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Repositories\\ConexaoBD.cs",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Repositories\\ConexaoBD.cs",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Repositories\\ConexaoBD.cs",
+              "RelativeToolTip": "SGH_Hotel\\Repositories\\ConexaoBD.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAkwBEAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T12:06:30.169Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "FrmServicos.cs",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\FrmServicos.cs",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Forms\\FrmServicos.cs",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\FrmServicos.cs",
+              "RelativeToolTip": "SGH_Hotel\\Forms\\FrmServicos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T00:04:16.523Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "Formatador.cs",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Utils\\Formatador.cs",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Utils\\Formatador.cs",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Utils\\Formatador.cs",
+              "RelativeToolTip": "SGH_Hotel\\Utils\\Formatador.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T23:25:35.214Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "Constantes.cs",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Utils\\Constantes.cs",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Utils\\Constantes.cs",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Utils\\Constantes.cs",
+              "RelativeToolTip": "SGH_Hotel\\Utils\\Constantes.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T23:24:58.313Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "Sessao.cs",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Utils\\Sessao.cs",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Utils\\Sessao.cs",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Utils\\Sessao.cs",
+              "RelativeToolTip": "SGH_Hotel\\Utils\\Sessao.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAABRwA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T14:32:27.818Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "FrmPrincipal.resx",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\FrmPrincipal.resx",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Forms\\FrmPrincipal.resx",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\FrmPrincipal.resx",
+              "RelativeToolTip": "SGH_Hotel\\Forms\\FrmPrincipal.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-06-17T23:06:16.948Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "Form1.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\Form1.cs",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Forms\\Form1.cs",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\Form1.cs [Projeto]",
+              "RelativeToolTip": "SGH_Hotel\\Forms\\Form1.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T12:06:28.635Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\Form1.cs",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Forms\\Form1.cs",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\Form1.cs",
+              "RelativeToolTip": "SGH_Hotel\\Forms\\Form1.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAAACkAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T09:44:08.247Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "FrmUtilizadores.cs",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\FrmUtilizadores.cs",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Forms\\FrmUtilizadores.cs",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\FrmUtilizadores.cs",
+              "RelativeToolTip": "SGH_Hotel\\Forms\\FrmUtilizadores.cs",
+              "ViewState": "AgIAAJEAAAAAAAAAAMBcwKYAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T19:29:13.285Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "FrmReservas.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\FrmReservas.cs",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Forms\\FrmReservas.cs",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\FrmReservas.cs [Projeto]",
+              "RelativeToolTip": "SGH_Hotel\\Forms\\FrmReservas.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T23:02:32.915Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Forms\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\Form1.Designer.cs",
+              "RelativeToolTip": "SGH_Hotel\\Forms\\Form1.Designer.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T14:52:58.821Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "FacturaRepository.cs",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Repositories\\FacturaRepository.cs",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Repositories\\FacturaRepository.cs",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Repositories\\FacturaRepository.cs",
+              "RelativeToolTip": "SGH_Hotel\\Repositories\\FacturaRepository.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAABhwDoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T02:34:08.085Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "FrmRelatorioOcupacao.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\FrmRelatorioOcupacao.cs",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Forms\\FrmRelatorioOcupacao.cs",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\FrmRelatorioOcupacao.cs [Projeto]",
+              "RelativeToolTip": "SGH_Hotel\\Forms\\FrmRelatorioOcupacao.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T09:07:35.735Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "FrmServicos.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\FrmServicos.cs",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Forms\\FrmServicos.cs",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\FrmServicos.cs [Projeto]",
+              "RelativeToolTip": "SGH_Hotel\\Forms\\FrmServicos.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T23:56:23.415Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "FrmQuartos.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\FrmQuartos.cs",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Forms\\FrmQuartos.cs",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\FrmQuartos.cs [Projeto]",
+              "RelativeToolTip": "SGH_Hotel\\Forms\\FrmQuartos.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T22:23:55.795Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "FrmHistoricoClientes.cs",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\FrmHistoricoClientes.cs",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Forms\\FrmHistoricoClientes.cs",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\FrmHistoricoClientes.cs",
+              "RelativeToolTip": "SGH_Hotel\\Forms\\FrmHistoricoClientes.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAYwBkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T03:19:29.335Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "FrmHistoricoClientes.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\FrmHistoricoClientes.cs",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Forms\\FrmHistoricoClientes.cs",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\FrmHistoricoClientes.cs [Projeto]",
+              "RelativeToolTip": "SGH_Hotel\\Forms\\FrmHistoricoClientes.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T03:11:53.645Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "FrmClientes.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\FrmClientes.cs",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Forms\\FrmClientes.cs",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\FrmClientes.cs [Projeto]",
+              "RelativeToolTip": "SGH_Hotel\\Forms\\FrmClientes.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T19:37:07.074Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "FrmCheckOut.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\FrmCheckOut.cs",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Forms\\FrmCheckOut.cs",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\FrmCheckOut.cs [Projeto]",
+              "RelativeToolTip": "SGH_Hotel\\Forms\\FrmCheckOut.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T02:50:13.698Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "FrmCheckIn.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\FrmCheckIn.cs",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Forms\\FrmCheckIn.cs",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Forms\\FrmCheckIn.cs [Projeto]",
+              "RelativeToolTip": "SGH_Hotel\\Forms\\FrmCheckIn.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T23:43:21.152Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "ItemServicoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Repositories\\ItemServicoRepository.cs",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Repositories\\ItemServicoRepository.cs",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Repositories\\ItemServicoRepository.cs",
+              "RelativeToolTip": "SGH_Hotel\\Repositories\\ItemServicoRepository.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAIBZwAkAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T23:54:32.463Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "ClienteService.cs",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Services\\ClienteService.cs",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Services\\ClienteService.cs",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Services\\ClienteService.cs",
+              "RelativeToolTip": "SGH_Hotel\\Services\\ClienteService.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAqwA8AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T12:46:38.356Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "EstadiaService.cs",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Services\\EstadiaService.cs",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Services\\EstadiaService.cs",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Services\\EstadiaService.cs",
+              "RelativeToolTip": "SGH_Hotel\\Services\\EstadiaService.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAABgwBkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T12:50:22.42Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "FacturaService.cs",
+              "DocumentMoniker": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Services\\FacturaService.cs",
+              "RelativeDocumentMoniker": "SGH_Hotel\\Services\\FacturaService.cs",
+              "ToolTip": "C:\\Users\\NDEKA\\source\\repos\\SGH_Hotel\\SGH_Hotel\\Services\\FacturaService.cs",
+              "RelativeToolTip": "SGH_Hotel\\Services\\FacturaService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwCUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T12:51:16.734Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
